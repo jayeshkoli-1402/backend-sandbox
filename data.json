@@ -1,0 +1,26 @@
+{
+    "IT": {
+        "A004": {
+            "student_id": 34,
+            "name": "vb",
+            "branch": "IT"
+        }
+    },
+    "CSE": {
+        "A001": {
+            "student_id": 56,
+            "name": "Jay",
+            "branch": "CSE"
+        },
+        "A002": {
+            "student_id": 3,
+            "name": "veer",
+            "branch": "CSE"
+        },
+        "A003": {
+            "student_id": 7,
+            "name": "hp",
+            "branch": "CSE"
+        }
+    }
+}
